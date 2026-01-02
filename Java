@@ -1,0 +1,81 @@
+Core Java & OOPs
+Explain SOLID principles with real examples
+
+Abstraction vs Encapsulation (real-world example)
+
+What is immutability? How to create immutable classes
+
+How does HashMap work internally? What happens during resizing?
+
+ConcurrentHashMap vs Collections.synchronizedMap()
+
+Thread lifecycle + Thread.start() vs run()
+
+ExecutorService vs ForkJoinPool
+
+Custom sorting using Comparator & Comparable
+
+Java Memory Model (JMM) + volatile
+
+How to detect + fix memory leaks in Java
+
+⚙️ Spring Framework / Spring Boot
+Lifecycle of a Spring Bean
+
+@Autowired vs @Inject
+
+How @Transactional works internally (Propagation + Isolation)
+
+What are Spring Boot Starters?
+
+Creating custom annotations in Spring
+
+ApplicationContext vs BeanFactory
+
+How Spring performs dependency injection using reflection
+
+CommandLineRunner vs ApplicationRunner
+
+How to externalize configuration in Spring Boot
+
+Spring Boot Actuator — most used endpoints
+
+🌐 Microservices Architecture
+What is service discovery? (e.g., Eureka/Consul)
+
+REST vs Kafka vs gRPC — when to use each
+
+Common microservice challenges & solutions
+
+Microservices security: OAuth2/JWT
+
+What is distributed tracing? (Zipkin, Sleuth, OpenTelemetry)
+
+Circuit Breaker, Retry, Rate Limiting
+
+Inter-service transactions (Saga, 2PC)
+
+Role of an API Gateway
+
+Spring Cloud Config Server
+
+💻 Coding / Problem-Solving (EPAM Favorites)
+Second highest number in an array
+
+Reverse Linked List (iterative + recursive)
+
+First non-repeated character in a string
+
+Implement an LRU Cache
+
+Find pair sum equal to a target
+
+Producer-Consumer using wait() & notify()
+
+REST API → Top 5 highest salaries by department
+
+Sort Employee by salary → then by name
+
+Calculate totals by user ID using streams
+
+Implement API rate limiting in Java
